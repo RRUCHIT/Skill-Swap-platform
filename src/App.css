@@ -1,0 +1,41 @@
+/* Reset default Vite styles that interfere with Bootstrap */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.nav-hover:hover {
+  background-color: rgba(139, 69, 19, 0.05);
+  transform: translateY(-1px);
+}
+
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(139, 69, 19, 0.1) !important;
+}
+
+/* Navbar mobile enhancements */
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    background: linear-gradient(135deg, #f7f1e3 0%, #e8dcc6 100%);
+    border-radius: 12px;
+    margin-top: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(139, 69, 19, 0.15);
+    border: 1px solid rgba(139, 69, 19, 0.1);
+  }
+  
+  .nav-item {
+    margin-bottom: 5px;
+  }
+}
